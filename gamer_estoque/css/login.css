@@ -1,0 +1,205 @@
+:root {
+    --brand-dark:        #0D0D0D;
+    --brand-purple:      #7B2FBE;
+    --brand-purple-light:#9B4DDD;
+    --brand-purple-glow: #A855F7;
+    --brand-silver:      #C8C8D4;
+    --bg-card:           #1A1A2E;
+    --text-main:         #E8E8F0;
+    --text-muted:        #8888A0;
+    --danger:            #EF4444;
+    --success:           #10B981;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: var(--brand-dark);
+    background-image:
+        radial-gradient(ellipse at 20% 50%, rgba(123, 47, 190, 0.15) 0%, transparent 60%),
+        radial-gradient(ellipse at 80% 20%, rgba(168, 85, 247, 0.10) 0%, transparent 50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Card */
+
+.login-card {
+    background: var(--bg-card);
+    border: 1px solid rgba(123, 47, 190, 0.35);
+    padding: 2.5rem 2.25rem;
+    border-radius: 1.25rem;
+    width: 100%;
+    max-width: 420px;
+    box-shadow:
+        0 0 40px rgba(123, 47, 190, 0.2),
+        0 20px 40px rgba(0, 0, 0, 0.6);
+}
+
+/* Header */
+
+.login-header {
+    text-align: center;
+    margin-bottom: 1.75rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.login-logo {
+    width: 150px;
+    height: auto;
+    margin-bottom: 0.5rem;
+    filter: drop-shadow(0 0 12px rgba(168, 85, 247, 0.4));
+}
+
+.login-header p {
+    color: var(--text-muted);
+    font-size: 0.875rem;
+    letter-spacing: 0.5px;
+}
+
+/* Abas */
+
+.tabs {
+    display: flex;
+    background: #0D0D1A;
+    border-radius: 0.625rem;
+    padding: 4px;
+    margin-bottom: 1.75rem;
+    border: 1px solid rgba(123, 47, 190, 0.2);
+}
+
+.tab-btn {
+    flex: 1;
+    padding: 0.6rem;
+    background: none;
+    border: none;
+    border-radius: 0.5rem;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s;
+}
+
+.tab-btn.active {
+    background: linear-gradient(135deg, var(--brand-purple), var(--brand-purple-light));
+    color: white;
+    box-shadow: 0 2px 10px rgba(123, 47, 190, 0.4);
+}
+
+/* Painéis */
+
+.tab-panel {
+    display: none;
+}
+
+.tab-panel.active {
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+}
+
+/* Inputs */
+
+.input-group {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-icon {
+    position: absolute;
+    left: 1rem;
+    color: var(--text-muted);
+    width: 18px;
+    height: 18px;
+}
+
+input {
+    width: 100%;
+    padding: 0.875rem 1rem 0.875rem 3rem;
+    background: #0D0D1A;
+    border: 1px solid rgba(123, 47, 190, 0.25);
+    border-radius: 0.625rem;
+    font-size: 0.95rem;
+    color: var(--text-main);
+    transition: all 0.2s;
+    outline: none;
+}
+
+input::placeholder {
+    color: var(--text-muted);
+}
+
+input:focus {
+    border-color: var(--brand-purple-glow);
+    box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.12);
+}
+
+/* Botão */
+
+.btn-login {
+    background: linear-gradient(135deg, var(--brand-purple), var(--brand-purple-light));
+    color: white;
+    border: none;
+    padding: 0.9rem;
+    border-radius: 0.625rem;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    transition: all 0.2s;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 15px rgba(123, 47, 190, 0.4);
+    margin-top: 0.25rem;
+}
+
+.btn-login:hover {
+    background: linear-gradient(135deg, var(--brand-purple-light), var(--brand-purple-glow));
+    box-shadow: 0 6px 20px rgba(168, 85, 247, 0.5);
+    transform: translateY(-1px);
+}
+
+.btn-login:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Mensagens de feedback */
+
+.msg-feedback {
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+    text-align: center;
+    font-weight: 500;
+}
+
+.msg-erro {
+    background-color: rgba(239, 68, 68, 0.1);
+    color: #F87171;
+    border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.msg-sucesso {
+    background-color: rgba(16, 185, 129, 0.1);
+    color: #34D399;
+    border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.hidden {
+    display: none !important;
+}

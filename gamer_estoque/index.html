@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Front Gamer - Login</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/login.css">
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+    <link rel="icon" href="assets/Vortex gamer.png" type="image/png">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-card">
+
+            <header class="login-header">
+                <img src="assets/Vortex gamer.png" alt="Logo-FrontGamer" class="login-logo">
+                <p>Gestão de Estoque Gamer</p>
+            </header>
+
+            <!-- Abas -->
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="login">Entrar</button>
+                <button class="tab-btn" data-tab="cadastro">Criar Conta</button>
+            </div>
+
+            <!-- Formulário de Login -->
+            <form id="form-login" class="login-form tab-panel active">
+                <div class="input-group">
+                    <i data-lucide="mail" class="input-icon"></i>
+                    <input type="text" id="usuario" placeholder="E-mail" required>
+                </div>
+
+                <div class="input-group">
+                    <i data-lucide="lock" class="input-icon"></i>
+                    <input type="password" id="senha" placeholder="Senha" required>
+                </div>
+
+                <div id="mensagemErro" class="msg-feedback msg-erro hidden"></div>
+
+                <button type="submit" class="btn-login">
+                    <span>Entrar no Sistema</span>
+                    <i data-lucide="log-in"></i>
+                </button>
+            </form>
+
+            <!-- Formulário de Cadastro -->
+            <form id="form-cadastro" class="login-form tab-panel">
+                <div class="input-group">
+                    <i data-lucide="user" class="input-icon"></i>
+                    <input type="text" id="cad-nome" placeholder="Nome completo" required>
+                </div>
+
+                <div class="input-group">
+                    <i data-lucide="mail" class="input-icon"></i>
+                    <input type="email" id="cad-email" placeholder="E-mail" required>
+                </div>
+
+                <div class="input-group">
+                    <i data-lucide="lock" class="input-icon"></i>
+                    <input type="password" id="cad-senha" placeholder="Senha" required>
+                </div>
+
+                <div class="input-group">
+                    <i data-lucide="shield-check" class="input-icon"></i>
+                    <input type="password" id="cad-confirma" placeholder="Confirmar senha" required>
+                </div>
+
+                <div id="mensagemCadastro" class="msg-feedback hidden"></div>
+
+                <button type="submit" class="btn-login">
+                    <span>Criar Conta</span>
+                    <i data-lucide="user-plus"></i>
+                </button>
+            </form>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/login.js"></script>
+</body>
+</html>
